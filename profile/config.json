@@ -1,0 +1,14 @@
+{
+  "user":"tranquocnguyen","name":"Trần Quốc Nguyên","pixel":"NGUYEN",
+  "role":"Mobile development & computer vision",
+  "place":"HUTECH  /  Ho Chi Minh City, Vietnam",
+  "about":[["HEAD","Building TrafficLaw VN with Flutter"],["AI","Training YOLO to recognize traffic signs"],["MAPS","Exploring GPS and street-level maps"],["2023","Started studying IT at HUTECH"]],
+  "stack":["Flutter","Dart","Android","Python","OpenCV","PyTorch","Java","C#","MySQL","Git","GitHub","Firebase","Docker","Postman","VS Code","Figma"],
+  "projects":[
+    ["Download-Music-In-Telegram-ALL-","Telegram Music","Download audio files from Telegram.","Python","Automation"],
+    ["Nhom14_LapTrinhMang","Network Programming","Network programming coursework.","Team 14","HUTECH"],
+    ["Traffic-Sign-Detection","Traffic Sign Detection","Explore road sign detection.","Fork","Computer vision"],
+    ["register","is-a.dev","Community subdomain registration.","Fork","JavaScript"]
+  ],
+  "links":[["GitHub","https://github.com/tranquocnguyen"],["Repositories","https://github.com/tranquocnguyen?tab=repositories"],["Stars","https://github.com/tranquocnguyen?tab=stars"],["Activity","https://github.com/tranquocnguyen?tab=overview"]]
+}
