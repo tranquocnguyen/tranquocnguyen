@@ -1,0 +1,38 @@
+name: Profile cards
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 17 * * *'
+  push:
+    branches: [main]
+    paths: ['profile/**', '!profile/cards/**', 'package*.json', '.github/workflows/profile-cards.yml']
+permissions:
+  contents: write
+concurrency: profile-cards
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the verified initial profile once
+        if: hashFiles('Nguyen-GitHub-Profile.zip') == '5ed5e0e2316cd8182e7bb0b36dbdd39459d3223e4a438cf483a850090f0fa7ee' && hashFiles('profile/config.json') == ''
+        run: |
+          unzip -n Nguyen-GitHub-Profile.zip 'profile/*' 'README.md' 'package*.json' '.gitignore' 'FONT-LICENSE.txt'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md profile package*.json .gitignore FONT-LICENSE.txt
+          git rm Nguyen-GitHub-Profile.zip
+          git commit -m 'Publish animated profile and pixel portrait'
+          git push
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm run refresh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md profile/cards
+          git diff --cached --quiet || (git commit -m 'Refresh profile cards' && git push)
