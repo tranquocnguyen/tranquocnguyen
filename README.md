@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" alt="Trần Quốc Nguyên | Mobile development &amp; computer vision | HUTECH  /  Ho Chi Minh City, Vietnam" src="profile/cards/header-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" alt="Trần Quốc Nguyễn | Mobile development &amp; computer vision | HUTECH  /  Ho Chi Minh City, Vietnam" src="profile/cards/header-light.svg"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" alt="Building TrafficLaw VN with Flutter / Training YOLO to recognize traffic signs / Exploring GPS and street-level maps / Started studying IT at HUTECH" src="profile/cards/about-light.svg"></picture>
 
